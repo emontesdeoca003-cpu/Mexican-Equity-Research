@@ -1,0 +1,11 @@
+﻿indicador,metodologia
+Rendimiento anualizado,Rendimiento anualizado geométrico utilizando 252 días bursátiles.
+Volatilidad anualizada,Desviación estándar diaria multiplicada por la raíz cuadrada de 252.
+Maximum Drawdown,Máxima caída porcentual respecto al máximo histórico acumulado.
+Sharpe Ratio,Rendimiento diario promedio excedente dividido entre volatilidad diaria y anualizado con raíz de 252.
+Beta,Covarianza entre rendimiento de la emisora e IPC dividida entre varianza del IPC.
+Alpha de Jensen,Rendimiento diario de la emisora menos rendimiento esperado según CAPM. Anualización aritmética por 252.
+Tasa libre de riesgo,CETES de referencia: 6.19% anual. Convertida a tasa diaria dividiendo entre 252.
+Precios históricos,Precios ajustados para emisoras y precio de cierre para el IPC.
+Periodo comparable,Únicamente fechas coincidentes entre las seis emisoras y el IPC.
+Alpha estadístico,No se ha realizado una prueba de significancia estadística.
